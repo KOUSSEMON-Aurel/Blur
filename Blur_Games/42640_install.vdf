@@ -1,0 +1,46 @@
+"InstallScript"
+{
+	"Registry"
+	{
+		"HKEY_LOCAL_MACHINE\\SOFTWARE\\Activision\\Blur"
+		{
+			"string"
+			{
+				"EXEString"		"%INSTALLDIR%\\Blur.exe"
+				"InstallPath"		"%INSTALLDIR%"
+				"IntVersion"		"22.000000"
+				"Version"		"1.000000"
+				"DigitalDistribution"		"STEAM"
+			}
+		}
+	}
+	"Run Process"
+	{
+		"DirectX"
+		{
+			"process 1"		"%INSTALLDIR%\\redist\\DirectX\\DXSETUP.exe"
+			"command 1"		"/silent"
+			"Description"		"DirectX Installation"
+			"NoCleanUp"		"1"
+		}
+		"VC++"
+		{
+			"process 1"		"%INSTALLDIR%\\redist\\vcredist_x86.exe"
+			"command 1"		"/q:a"
+			"Description"		"VC++ Redist Installation"
+			"NoCleanUp"		"1"
+		}
+		"PhysX Version"
+		{
+			"HasRunKey"		"HKEY_LOCAL_MACHINE\\SOFTWARE\\AGEIA Technologies"
+			"process 1"		"%INSTALLDIR%\\redist\\PhysX_8.12.25_9.09.0025_SystemSoftware.exe"
+			"command 1"		"/quiet"
+			"NoCleanUp"		"1"
+			"MinimumHasRunValue"		"9090025"
+		}
+	}
+}
+"kvsignatures"
+{
+	"InstallScript"		"91f0ec41647660a9b8009745e879e7afadd643f47065bfaca7bf501b48eafa66f4855eee82b3417b861a343e3bb8feb6381f3766a0432fd9f2e465d6150ec3c96c94f12e48a958042bf8ccc8f1eac8a148607ad144e065a1e8ad44fe7abced0e9d22c277894d692a62d9dff7acfbfeacc05a706771726ad39b38e8e233ed955a"
+}

@@ -1,0 +1,44 @@
+Please note that Blur(TM) does not support Microsoft(R) Windows(R) 2000. 
+
+Minimum System Requirements for Microsoft(R) Windows(R) XP: 
+3D hardware accelerator card required - 100% DirectX(R) 9.0c-compliant 256 MB video card and drivers* 
+Microsoft(R) Windows(R) XP
+Intel(R) Pentium(R) D Dual Core 3.4 GHz or Intel(R) Core(TM)2 E6300 or AMD Athlon(TM) 64 x2 3800+
+1 GB of RAM 
+9 GB of uncompressed hard disk space (plus 400 MB for the Windows(R) swap file and 128 KB free for saved games) 
+A 100% Windows(R) XP-compatible computer system including: 
+DirectX(R) 9.0c (Included) 
+100% DirectX(R) 9.0c-compliant true 16-bit sound card and drivers 
+100% Windows(R) XP-compatible mouse, keyboard and drivers 
+100% Windows(R) XP-compatible 6x speed DVD-ROM drive (600 K/sec sustained transfer rate) and drivers **
+
+*Supported Chipsets for Windows(R) XP
+All NVIDIA(R) GeForce(R) 6600 GT 256 MB RAM and better chipsets (excluding 8400 cards)
+All ATI Radeon(TM) 1600XT 256 MB RAM and better chipsets (excluding X1800 GTO, Radeon HD2400, Radeon HD2600, and Radeon HD3450)
+
+Motherboard integrated video chipsets not supported
+
+Minimum System Requirements for Microsoft(R) Windows Vista(R) or Microsoft(R) Windows(R) 7 : 
+3D hardware accelerator card required - 100% DirectX(R) 9.0c-compliant 256 MB video card and drivers* 
+Microsoft(R) Windows Vista(R) or Microsoft(R) Windows(R) 7
+Intel(R) Pentium(R) D Dual Core 3.4 GHz or Intel(R) Core(TM)2 E6300 or AMD Athlon(TM) 64 x2 3800+ 
+2 GB of RAM 
+9 GB of uncompressed hard disk space (plus 400 MB for the Windows(R) swap file and 128 KB free for saved games) 
+A 100% Windows Vista(R) or Windows(R) 7-compliant true 16-bit sound card and drivers 
+100% Windows Vista(R) or Windows(R) 7-compatible computer system including: 
+DirectX(R) 9.0c (Included) 
+100% DirectX(R) 9.0c-compliant true 16-bit sound card and drivers 
+100% Windows Vista(R) or Windows(R) 7-compatible mouse, keyboard and drivers 
+100% Windows Vista(R) or Windows(R) 7-compatible 6x speed DVD-ROM drive (600 K/sec sustained transfer rate) and drivers**
+
+*Supported Chipsets for Windows Vista(R) or Windows(R) 7
+All NVIDIA(R) GeForce(R) 6600 GT 256 MB RAM and better chipsets (excluding 8400 cards)
+All ATI Radeon(TM) 1600XT 256 MB RAM and better chipsets (excluding X1800 GTO, Radeon HD2400, Radeon HD2600, and Radeon HD3450)
+
+Motherboard integrated video chipsets not supported
+
+**Not applicable if software purchased via digital download
+
+***Note: Blur has a known issue which may affect ATI Radeon X series graphics cards. An update may be made available to fix these issues. Please follow the prompts in game to install the latest updates.
+
+

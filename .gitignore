@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+serveur/venv/
+venv/
+ENV/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large/Binary files that might be submodules or research data
+# (Optionnel: décommentez si vous voulez ignorer les PDF ou certains dossiers de recherche)
+# research/
+# *.pdf
